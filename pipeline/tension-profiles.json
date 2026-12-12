@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "description": "Reusable 45-second One-Pass Block Tension Profiles to prevent repetitive pacing across cinematic SF productions.",
+  "profiles": [
+    {
+      "id": "accelerando",
+      "name": "Accelerando (가속 폭발형)",
+      "best_for": "미스터리, 각성, 밀실 침입, 추격 SF",
+      "beat_count_range": [14, 18],
+      "phases": [
+        { "name": "Hook", "start_s": 0.0, "end_s": 8.0, "asl_s": 2.6, "energy": 0.45, "transitions": ["cut", "j_cut"] },
+        { "name": "Escalation", "start_s": 8.0, "end_s": 21.5, "asl_s": 2.6, "energy": 0.70, "transitions": ["cut", "l_cut", "whip"] },
+        { "name": "Climax Rush", "start_s": 21.5, "end_s": 34.8, "asl_s": 1.9, "energy": 1.00, "transitions": ["match_cut", "whip", "glitch", "crash_zoom"] },
+        { "name": "Twist & Silence Drop", "start_s": 34.8, "end_s": 45.0, "asl_s": 5.1, "energy": 0.25, "transitions": ["cut", "fade_out"] }
+      ]
+    },
+    {
+      "id": "shock_first",
+      "name": "Shock-First Cold Open (선충격 역추적형)",
+      "best_for": "재난, 타임루프, 추격전, 네오-누아르 SF",
+      "beat_count_range": [15, 18],
+      "phases": [
+        { "name": "Cold Shock", "start_s": 0.0, "end_s": 5.0, "asl_s": 1.25, "energy": 0.95, "transitions": ["jump_cut", "whip", "flash"] },
+        { "name": "Investigate", "start_s": 5.0, "end_s": 20.0, "asl_s": 3.0, "energy": 0.50, "transitions": ["cut", "l_cut"] },
+        { "name": "Second Surge", "start_s": 20.0, "end_s": 38.0, "asl_s": 1.6, "energy": 1.00, "transitions": ["match_cut", "glitch", "whip"] },
+        { "name": "Aftermath", "start_s": 38.0, "end_s": 45.0, "asl_s": 3.5, "energy": 0.30, "transitions": ["cut", "dissolve"] }
+      ]
+    },
+    {
+      "id": "pulse_silence",
+      "name": "Pulse & Silence (심박-정적 교차형)",
+      "best_for": "생존 공포, 폐소공포, 심리 스릴러 SF",
+      "beat_count_range": [14, 16],
+      "phases": [
+        { "name": "Quiet Dread", "start_s": 0.0, "end_s": 9.0, "asl_s": 3.0, "energy": 0.35, "transitions": ["cut"] },
+        { "name": "Pulse 1", "start_s": 9.0, "end_s": 15.0, "asl_s": 1.5, "energy": 0.85, "transitions": ["jump_cut", "whip"] },
+        { "name": "False Calm", "start_s": 15.0, "end_s": 23.0, "asl_s": 2.7, "energy": 0.40, "transitions": ["l_cut"] },
+        { "name": "Pulse 2 & Rupture", "start_s": 23.0, "end_s": 39.0, "asl_s": 1.6, "energy": 1.00, "transitions": ["match_cut", "glitch", "crash_zoom"] },
+        { "name": "Hollow Hold", "start_s": 39.0, "end_s": 45.0, "asl_s": 6.0, "energy": 0.15, "transitions": ["cut"] }
+      ]
+    },
+    {
+      "id": "continuous_drift",
+      "name": "Continuous Drift (롱테이크 + 플래시컷형)",
+      "best_for": "철학적 하드 SF, 우주 스케일, 초현실 시공간",
+      "beat_count_range": [10, 14],
+      "phases": [
+        { "name": "Macro Drift", "start_s": 0.0, "end_s": 12.0, "asl_s": 4.0, "energy": 0.45, "transitions": ["morph", "match_cut"] },
+        { "name": "Flash Intrusions", "start_s": 12.0, "end_s": 28.0, "asl_s": 2.0, "energy": 0.80, "transitions": ["flash", "glitch", "match_cut"] },
+        { "name": "Impossible Zoom", "start_s": 28.0, "end_s": 40.0, "asl_s": 2.4, "energy": 0.95, "transitions": ["zoom", "morph"] },
+        { "name": "Cosmic Stillness", "start_s": 40.0, "end_s": 45.0, "asl_s": 5.0, "energy": 0.20, "transitions": ["fade_out"] }
+      ]
+    }
+  ]
+}
+

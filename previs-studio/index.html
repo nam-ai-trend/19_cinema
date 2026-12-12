@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SIGNAL ZERO — Three.js Previs Studio (45s One-Pass)</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="dot"></span>
+          <strong>PREVIS STUDIO</strong>
+          <span class="subtitle">SIGNAL ZERO · 45.0s One-Pass · 16:9 · Accelerando</span>
+        </div>
+        <div class="controls">
+          <button id="btn-play" class="btn primary">Play</button>
+          <button id="btn-reset" class="btn">Reset</button>
+          <button id="btn-orbit" class="btn">Cam: Director</button>
+          <span id="timecode" class="mono">00.00s / 45.00s · f0000</span>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <section class="viewport-wrap">
+          <div id="canvas-host"></div>
+          <div class="hud-top">
+            <span id="hud-beat" class="pill">B01 · Hook</span>
+            <span id="hud-lens" class="pill mono">35mm</span>
+            <span id="hud-trans" class="pill mono">fade_in</span>
+            <span id="hud-mood" class="pill">crimson_pulse</span>
+          </div>
+          <div id="hud-dialogue" class="dialogue-bar hidden"></div>
+        </section>
+
+        <aside class="inspector">
+          <h3>Director's Beat Sheet</h3>
+          <div class="meta-block">
+            <label>Camera &amp; Movement</label>
+            <p id="info-camera">-</p>
+          </div>
+          <div class="meta-block">
+            <label>Emotion Direction (Anatomical)</label>
+            <p id="info-emotion">-</p>
+          </div>
+          <div class="meta-block">
+            <label>Location &amp; Strobe</label>
+            <p id="info-loc" class="mono">-</p>
+          </div>
+          <div class="meta-block">
+            <label>Pipeline Sync</label>
+            <p class="small">
+              Jointless Capsule Proxy coordinates synced 1:1 with Blender
+              <code>beats.json</code> (1,080 frames @ 24fps).
+            </p>
+          </div>
+        </aside>
+      </main>
+
+      <footer class="timeline-bar">
+        <input id="scrubber" type="range" min="0" max="45" step="0.01" value="0" />
+        <div id="beat-strip" class="beat-strip"></div>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
+
